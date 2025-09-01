@@ -1,10 +1,8 @@
 /*-------------------------------------------
-Programming Project 1: Coding in C: A Total Cell-ebration!
-	implements a 1 dimensional version of  
+	Implements a 1 dimensional version of  
 	Conway's Game of Life, 
 	a simple simulation of life
-Course: CS 211, Fall 2025, UIC
-Author: Ali Alkholaki
+Author: alialkho
 ------------------------------------------- */
 
 #include <stdio.h>
